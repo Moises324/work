@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="nuevoInvitado"> <!-- 1 -->
+<button id="agregarInvitado">Agregar</button> <!-- 2 -->
+<h3>Invitados: </h3>
+<ul id="invitados"></ul> <!-- 3 -->
+<!-- Video modal (oculto por defecto) -->
+<!-- HTML: Video modal (oculto por defecto) -->
+<div id="videoModal" style="display:none; position:fixed; inset:0; background:transparent; z-index:9999; align-items:center; justify-content:center;">
+  <video id="promoVideo" src="./SCREAMER  PARA ASUSTAR A TUS AMIGOS.mp4" style="width:100%; height:100%; object-fit:cover;" autoplay muted playsinline></video>
+</div>
+
+<!-- Supuestos de tu estructura (asegúrate de adaptar IDs si son diferentes) -->
+<input id="invitadoInput" type="text" placeholder="Nombre del invitado">
+<button id="btnAgregar">Agregar invitado</button>
+<ul id="listaDeInvitados"></ul>
+<script src="./list.js">
+</script>
+</body>
+</html>
